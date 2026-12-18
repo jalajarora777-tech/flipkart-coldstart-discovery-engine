@@ -58,5 +58,5 @@ offline candidate caching, followed by a lightweight online ranker.
 pip install -r requirements.txt
 pytest -v
 streamlit run app.py
-Flipkart Two-Stage Hybrid Product Recommender Page 2 of 2
+
 
